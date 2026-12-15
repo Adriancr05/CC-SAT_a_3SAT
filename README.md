@@ -1,1 +1,0 @@
-# CC-SAT_a_3SAT
